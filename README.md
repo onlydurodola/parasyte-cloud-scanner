@@ -1,4 +1,5 @@
 # parasyte-cloud-scanner
+<<<<<<< HEAD
 
 > Automated AWS security, compliance, and cost intelligence.
 
@@ -78,3 +79,6 @@ MIT
 ---
 
 Built by [Biola Lawal](https://linkedin.com/in/biolalawal) · [parasyte.cloud](https://parasyte.cloud)
+=======
+parasyte-scanner — AWS infrastructure monitor by parasyte.cloud.  Sends daily security and billing reports for your AWS account.
+>>>>>>> 8aa1dc163772c9d0225ff3175f3b5603fee93404
