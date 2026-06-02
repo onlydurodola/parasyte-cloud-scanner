@@ -139,7 +139,12 @@ aws stepfunctions start-execution \
 > into the notifier's environment, matching the original's env-var approach. For
 > production, consider sourcing it from AWS Secrets Manager / SSM SecureString.
 
-## Test locally
+## Test
+
+For a full account-level test plan (deploy → run → parity check → remediation →
+teardown), see **[docs/RUNBOOK.md](docs/RUNBOOK.md)**.
+
+### Test locally
 
 **Unit tests (no AWS, no credentials required):**
 

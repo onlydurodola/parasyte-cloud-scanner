@@ -16,6 +16,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from aws_cdk import (
+    CfnOutput,
     CfnParameter,
     Duration,
     RemovalPolicy,
@@ -244,3 +245,11 @@ class ParasyteStack(Stack):
                 )
             ],
         )
+
+        # ── Outputs (used by the testing runbook) ───────────────────────
+        CfnOutput(self, "StateMachineArn", value=state_machine.state_machine_arn,
+                  description="Start an on-demand scan against this ARN.")
+        CfnOutput(self, "NotificationsTopicArn", value=topic.topic_arn,
+                  description="SNS topic the report is published to.")
+        CfnOutput(self, "IdempotencyTableName", value=idem_table.table_name,
+                  description="DynamoDB table backing notifier idempotency.")
