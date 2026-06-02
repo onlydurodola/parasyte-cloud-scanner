@@ -1,0 +1,4 @@
+# Local test/dev dependencies. The pure-logic tests need only pytest.
+# Install function deps too if you want to exercise the handlers locally:
+#   pip install -r tests/requirements-dev.txt -r functions/security_scanner/requirements.txt
+pytest>=8.0.0

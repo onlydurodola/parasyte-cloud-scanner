@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-test/
+venv/
+*.egg-info/
+
+# CDK
+infra/cdk.out/
+cdk.out/
+.cdk.staging/
+
+# Build artifacts (the old monolith shipped a committed zip; don't repeat that)
+deployment.zip
+*.zip
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
