@@ -1,0 +1,4 @@
+# The common layer is intentionally dependency-free (standard library only).
+# Per-function dependencies (aws-lambda-powertools, boto3, pydantic) live in
+# each function's own requirements.txt. This file is kept for tooling/CDK
+# bundling consistency.
